@@ -1,0 +1,17 @@
+# Java
+backend/target/
+*.log
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/package-lock.json
+
+# Env
+.env
+.env.*
+
+# OS
+.DS_Store

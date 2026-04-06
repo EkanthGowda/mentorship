@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(255, 122, 89, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(46, 196, 182, 0.12), transparent 28%),
+    linear-gradient(180deg, #0b1020 0%, #090d18 100%);
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', sans-serif;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+code, pre, .font-mono {
+  font-family: 'SFMono-Regular', 'Menlo', 'Monaco', monospace;
+}
